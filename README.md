@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there! I'm Abdirahim 👋
 
-<!--
-**AbdirahimA/AbdirahimA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Identity & Access Management (IAM) Engineer** specializing in enterprise identity federation, cloud security, and automated provisioning.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Focus
+* **Identity Providers:** Okta, Azure AD (Entra ID)
+* **Protocols:** SAML 2.0, OIDC, OAuth 2.0, SCIM
+* **Service Providers:** Salesforce, AWS, Google Workspace
+* **Development:** Apex, JSON
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧪 Featured Labs
+* [Salesforce SSO via SAML 2.0] - (Coming soon!)
+* [Okta to Salesforce SCIM Provisioning] - (Coming soon!)
+
+📫 **Connect with me:** [www.linkedin.com/in/abdirahim-a-35bb7028a]
+
